@@ -24,6 +24,7 @@ Click any folder to view its contents, papers, and notes:
 | **03** | [📁 **`3-GIT-GITHUB`**](./3-GIT-GITHUB/) | **6-Hour Git & GitHub Mastery Blueprint, Conflict Drills & Command Cheat Sheet** |
 | **04** | [📁 **`4-FLUTTER-DEVELOPMENT`**](./4-FLUTTER-DEVELOPMENT/) | **3-Month Flutter & Dart Mastery Roadmap: UI Layouts, State Management, Firebase & Capstone** |
 | **05** | [📁 **`5-LLM-Engineering`**](./5-LLM-Engineering/) | **Large Language Models & Reasoning Models from Scratch: PyTorch Architecture, SFT, GRPO & Inference Scaling** |
+| **06** | [📁 **`6-AGENTIC-AI`**](./6-AGENTIC-AI/) | **2-Week Agentic AI Intensive: LangGraph, MCP, Agentic RAG, Multi-Agent Systems & Context Engineering (100% Free)** |
 
 ---
 
