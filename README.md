@@ -27,6 +27,7 @@ Click any folder to view its contents, papers, and notes:
 | **06** | [📁 **`6-AGENTIC-AI`**](./6-AGENTIC-AI/) | **2-Week Agentic AI Intensive: LangGraph, MCP, Agentic RAG, Multi-Agent Systems & Context Engineering (100% Free)** |
 | **07** | [📁 **`7-ML-SYSTEM-DESIGN`**](./7-ML-SYSTEM-DESIGN/) | **ML System Design Canon: Free Video Courses, Production Architecture Blogs, Retrieval & Ranking, Real-Time ML & MLOps** |
 | **08** | [📁 **`8-FASTAPI-BACKEND-FOR-AI`**](./8-FASTAPI-BACKEND-FOR-AI/) | **2-Week FastAPI & Backend for AI Sprint: Pydantic v2, Async Python, SSE Streaming, Redis Queues & Docker (100% Free)** |
+| **09** | [📁 **`9-LLMOps-AND-EVALS`**](./9-LLMOps-AND-EVALS/) | **2-Week LLMOps & Evals Sprint: Golden Datasets, LLM-as-a-Judge, RAGAS/DeepEval, Langfuse/LangSmith Tracing, vLLM & Quantization** |
 
 ---
 
