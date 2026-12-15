@@ -12,6 +12,9 @@ Most software engineers work behind a clean ticket queue: well-defined specs, st
 
 Pioneered by Palantir ("Deltas") and now central to AI labs and high-growth startups (OpenAI, Anthropic, LangChain, YC companies), the FDE sits at the intersection of **systems engineering, product discovery, and customer execution**. This **2-week sprint** teaches the core habits, technical skills, and decomposition frameworks needed to operate like an FDE from day one—using only **100% free, live-verified** essays, docs, talks, and playlists.
 
+> [!IMPORTANT]
+> **Prerequisites:** Assumes basic **Python, SQL, REST APIs, and Git** (covered in `3-GIT-GITHUB` and `8-FASTAPI-BACKEND-FOR-AI`). FDE is not a standalone coding skill you learn from zero in 2 weeks—this sprint is the **field-execution layer** on top of your existing engineering base (problem decomposition, messy integrations, rapid prototyping, and customer delivery).
+
 ---
 
 ## 🧭 The FDE Operating Loop
