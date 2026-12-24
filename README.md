@@ -5,6 +5,8 @@
 **A curated collection of study materials, question papers, notes, and technical resources.**
 
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
+[![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
+[![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
 [![GitHub stars](https://img.shields.io/github/stars/DNRaina/Learning-Resources?style=for-the-badge&color=ffd700)](https://github.com/DNRaina/Learning-Resources/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/DNRaina/Learning-Resources?style=for-the-badge&color=blue)](https://github.com/DNRaina/Learning-Resources/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](./LICENSE)

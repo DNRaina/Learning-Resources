@@ -3,6 +3,8 @@
 [⬅️ Return to Main Directory](../README.md)
 
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
+[![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
+[![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
 [![Cost](https://img.shields.io/badge/100%25%20Free-Verified%20Open%20Resources-brightgreen?style=for-the-badge)](#-the-100-free-curated-vault)
 [![Sprint](https://img.shields.io/badge/Sprint-2%20Weeks%20(14%20Days)-blue?style=for-the-badge)](#-2-week-intensive-sprint-days-114)
 [![Stack](https://img.shields.io/badge/Stack-Evals%20%7C%20Langfuse%20%7C%20vLLM%20%7C%20GGUF-8A2BE2?style=for-the-badge)](#-the-llmops-production-loop)

@@ -3,6 +3,8 @@
 [⬅️ Return to Main Directory](../README.md)
 
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
+[![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
+[![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
 [![Dart Docs](https://img.shields.io/badge/Dart-Official%20Docs-blue?style=for-the-badge&logo=dart)](https://dart.dev/)
 [![Flutter Docs](https://img.shields.io/badge/Flutter-Dev%20Docs-02569B?style=for-the-badge&logo=flutter)](https://flutter.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](../LICENSE)
