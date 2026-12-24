@@ -5,9 +5,6 @@
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
 [![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
 [![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
-[![Cost](https://img.shields.io/badge/100%25%20Free-Verified%20Open%20Resources-brightgreen?style=for-the-badge)](#-part-i--free-video-courses--youtube-playlists)
-[![Focus](https://img.shields.io/badge/Focus-Production%20ML%20%26%20Architecture-blue?style=for-the-badge)](#-the-anatomy-of-a-production-ml-system)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](../LICENSE)
 
 Most machine learning models fail long before gradient descent begins—and the ones that survive training usually break in production. In a notebook, accuracy is a static score on a clean CSV. In the real world, accuracy is a moving target negotiated under strict latency budgets, skewed feature pipelines, silent data drift, and shifting user feedback loops.
 

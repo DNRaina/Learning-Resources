@@ -5,11 +5,6 @@
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
 [![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
 [![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
-[![freeCodeCamp Course](https://img.shields.io/badge/Course-freeCodeCamp%20Git%20%26%20GitHub-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=RGOj5yH7evk)
-[![Guide](https://img.shields.io/badge/Guide-Git%20%26%20GitHub%20Mastery-blue?style=for-the-badge&logo=git)](#-6-hour-study-schedule)
-[![Interactive Practice](https://img.shields.io/badge/Practice-Learn%20Git%20Branching-orange?style=for-the-badge&logo=javascript)](https://learngitbranching.js.org/)
-[![GitHub Skills](https://img.shields.io/badge/GitHub-Skills-purple?style=for-the-badge&logo=github)](https://skills.github.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](../LICENSE)
 
 A structured, zero-fluff, hands-on plan engineered to take you from initial repository setup to collaborating with pull requests, resolving merge conflicts, and publishing a clean developer portfolio in **6 focused hours**.
 

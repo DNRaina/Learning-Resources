@@ -31,6 +31,7 @@ Click any folder to view its contents, papers, and notes:
 | **08** | [📁 **`8-FASTAPI-BACKEND-FOR-AI`**](./8-FASTAPI-BACKEND-FOR-AI/) | **2-Week FastAPI & Backend for AI Sprint: Pydantic v2, Async Python, SSE Streaming, Redis Queues & Docker (100% Free)** |
 | **09** | [📁 **`9-LLMOps-AND-EVALS`**](./9-LLMOps-AND-EVALS/) | **2-Week LLMOps & Evals Sprint: Golden Datasets, LLM-as-a-Judge, RAGAS/DeepEval, Langfuse/LangSmith Tracing, vLLM & Quantization** |
 | **10** | [📁 **`10-FDE-BASICS`**](./10-FDE-BASICS/) | **2-Week Forward Deployed Engineer (FDE) Sprint: Problem Decomposition, Messy Integrations, Rapid Prototyping & Field Deployment** |
+| **11** | [📁 **`11-VLLM`**](./11-VLLM/) | **vLLM & PagedAttention: High-Throughput LLM Serving, Continuous Batching, KV Cache Architecture & [PagedAttention Paper](https://arxiv.org/abs/2309.06180)** |
 
 ---
 

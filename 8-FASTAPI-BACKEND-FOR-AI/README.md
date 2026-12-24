@@ -5,10 +5,6 @@
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
 [![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
 [![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
-[![Cost](https://img.shields.io/badge/100%25%20Free-Verified%20Open%20Resources-brightgreen?style=for-the-badge)](#-the-100-free-curated-vault)
-[![Sprint](https://img.shields.io/badge/Sprint-2%20Weeks%20(14%20Days)-blue?style=for-the-badge)](#-2-week-intensive-sprint-days-114)
-[![Stack](https://img.shields.io/badge/Stack-FastAPI%20%7C%20Async%20%7C%20SSE%20%7C%20Docker-009688?style=for-the-badge)](#-architecture-of-an-ai-backend)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](../LICENSE)
 
 An AI model or agent sitting in a Jupyter notebook is a demo, not a product. The moment real users hit it, everything that seemed trivial becomes your bottleneck: blocking the event loop on an external LLM call, buffering a 10-second response instead of streaming tokens, crashing on malformed JSON, or timing out HTTP requests on long document-ingestion jobs.
 

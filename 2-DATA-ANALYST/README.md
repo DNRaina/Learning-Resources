@@ -5,8 +5,6 @@
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
 [![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
 [![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
-[![Curriculum](https://img.shields.io/badge/Curriculum-Data%20Analyst%202026-blue?style=for-the-badge)](#-4-week-intensive-sprint-fast-track-career-blueprint)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](../LICENSE)
 
 A complete, structured curriculum and learning vault for aspiring and practicing **Data Analysts**. Includes an intensive 4-week fast-track sprint, essential toolchains, hands-on project ideas, and verified, direct search links to **free, high-yield YouTube tutorials, masterclasses, and playlists**.
 

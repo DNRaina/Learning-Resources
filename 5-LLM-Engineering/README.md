@@ -5,10 +5,6 @@
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
 [![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
 [![1-on-1 Classes](https://img.shields.io/badge/Personalized%201--on--1%20Classes-Book%20Now-8A2BE2?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/NWaoUy4F8yxRHh5B7)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.x%20from%20Scratch-EE4C2C?style=for-the-badge&logo=pytorch)](https://pytorch.org/)
-[![Must Track](https://img.shields.io/badge/Track-Reasoning%20Models%20(RLVR%20%2F%20GRPO)-8A2BE2?style=for-the-badge)](#-must-track-building-reasoning-models-from-scratch-sebastian-raschka)
-[![Preferable Track](https://img.shields.io/badge/Track-LLMs%20from%20Scratch-blue?style=for-the-badge)](#-preferable-track-build-a-large-language-model-from-scratch-sebastian-raschka)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](../LICENSE)
 
 A rigorous, zero-fluff, production-grade roadmap and curriculum engineered to take you from foundational neural network mathematics to writing complete GPT architectures line-by-line in pure PyTorch, pretraining, fine-tuning (SFT, LoRA, DPO), and mastering **Large Reasoning Models (LRMs)** with Test-Time Compute, Inference Scaling, GRPO (DeepSeek-R1 style RLVR), and distillation.
 
