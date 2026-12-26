@@ -1,6 +1,6 @@
 # 📊 LLMOps & Evals: Evaluation, Observability & Serving (2-Week Sprint)
 
-[⬅️ Return to Main Directory](../README.md)
+[⬅️ Return to Main Directory](../../README.md)
 
 [![YouTube Channel](https://img.shields.io/badge/YouTube-@dhruvnarayanraina-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dhruvnarayanraina)
 [![Instagram](https://img.shields.io/badge/Instagram-@dhruvtalkstech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhruvtalkstech/)
